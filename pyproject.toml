@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "recall4d"
+version = "0.2.0"
+description = "Recall4D: remembering instead of re-predicting, for long-horizon feed-forward 4D tracking"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Tianle Lyu" }]
+requires-python = ">=3.10"
+# torch and the other heavy libraries come with the backbone you install (Point4D, 4RC)
+dependencies = ["numpy", "scipy", "opencv-python", "pillow"]
+
+[project.urls]
+Homepage = "https://kincin.github.io/Recall4D/"
+Repository = "https://github.com/Recall4D/Recall4D"
+
+[tool.setuptools.packages.find]
+include = ["recall4d*"]
